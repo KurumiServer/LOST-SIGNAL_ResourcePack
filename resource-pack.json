@@ -1,9 +1,9 @@
 {
   "format_version": 1,
   "source_repository": "KurumiServer/LOST-SIGNAL",
-  "source_commit": "18398e932696d3c03bbe4267a5337bfb2e8b0608",
+  "source_commit": "730fe8f36d7653c991449fe603eb8ef9a7610b0b",
   "filename": "lost-signal.zip",
   "url": "https://raw.githubusercontent.com/KurumiServer/LOST-SIGNAL_ResourcePack/main/lost-signal.zip",
-  "sha1": "06c94263fef0de075bf9d01409239fb4e52a799e",
-  "sha256": "4cee681f68da84762b63ba49df8ef29ad97eb61ef2e1fde0eb40d6de3355447c"
+  "sha1": "8f57cc4422aba0f1d1e9a684863c9fa1f692d2b7",
+  "sha256": "e06778ddee9cfb682edf00a51b1c87c2a342fe144313fe8f36eb12c5d1346fc2"
 }
